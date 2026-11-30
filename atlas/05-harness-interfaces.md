@@ -4,9 +4,9 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [OAR](https://github.com/botiverse/oar) | SDK + CLI + MCP | 🟡 beta | 782 | 1139 | 2026-11-26 | ✗ |
-| [HarnessRouter (UHP)](https://github.com/HarnessRouter/harnessrouter) | spec + reference impl | 🟡 beta | 4570 | 637 | 2026-11-26 | ✗ |
-| [Agent Protocol](https://github.com/langchain-ai/agent-protocol) | HTTP spec + SDKs | 🟡 beta | 700 | 24 | 2026-11-19 | ✗ |
+| [OAR](https://github.com/botiverse/oar) | SDK + CLI + MCP | 🟡 beta | 818 | 1168 | 2026-11-30 | ✗ |
+| [HarnessRouter (UHP)](https://github.com/HarnessRouter/harnessrouter) | spec + reference impl | 🟡 beta | 4610 | 629 | 2026-11-30 | ✗ |
+| [Agent Protocol](https://github.com/langchain-ai/agent-protocol) | HTTP spec + SDKs | 🟡 beta | 701 | 24 | 2026-11-19 | ✗ |
 
 ### notes
 - **OAR** — Open Agent Runtime — one programming interface for ~15 coding-agent harnesses. *(source-verified 2026-11-18)*

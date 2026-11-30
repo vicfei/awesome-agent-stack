@@ -1,263 +1,263 @@
 {
   "microsoft/language-server-protocol": {
-    "stars": 13094,
+    "stars": 13104,
     "pushed": "2026-11-26T11:19:57Z",
     "lastRelease": "2026-11-26",
-    "commits90d": 32,
+    "commits90d": 30,
     "archived": false
   },
   "openai/agents.md": {
-    "stars": 25719,
+    "stars": 25776,
     "pushed": "2026-09-10T18:46:16Z",
     "lastRelease": "2026-09-10",
     "commits90d": 2,
     "archived": false
   },
   "anthropics/skills": {
-    "stars": 201074,
+    "stars": 202716,
     "pushed": "2026-11-16T14:22:50Z",
     "lastRelease": "2026-11-16",
-    "commits90d": 12,
+    "commits90d": 11,
     "archived": false
   },
   "AnswerDotAI/llms-txt": {
-    "stars": 2702,
-    "pushed": "2026-09-24T18:21:11Z",
-    "lastRelease": "2026-09-24",
+    "stars": 2704,
+    "pushed": "2026-11-28T19:53:54Z",
+    "lastRelease": "2026-11-28",
     "commits90d": 7,
     "archived": false
   },
   "modelcontextprotocol/modelcontextprotocol": {
-    "stars": 9775,
-    "pushed": "2026-11-26T20:04:05Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 277,
+    "stars": 9798,
+    "pushed": "2026-11-30T08:09:45Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 273,
     "archived": false
   },
   "vercel/agents-json": {
     "error": "Not Found"
   },
   "microsoft/nlweb": {
-    "stars": 6264,
+    "stars": 6265,
     "pushed": "2026-08-11T20:35:58Z",
     "lastRelease": "2026-08-11",
     "commits90d": 0,
     "archived": false
   },
   "a2aproject/A2A": {
-    "stars": 26707,
-    "pushed": "2026-11-25T14:51:19Z",
-    "lastRelease": "2026-11-25",
-    "commits90d": 49,
+    "stars": 26756,
+    "pushed": "2026-11-30T13:23:37Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 50,
     "archived": false
   },
   "agent-network-protocol/ANP": {
     "stars": 360,
     "pushed": "2026-11-13T12:28:17Z",
     "lastRelease": "2026-11-13",
-    "commits90d": 61,
+    "commits90d": 60,
     "archived": false
   },
   "nepsig/aitp": {
     "error": "Not Found"
   },
   "zed-industries/agent-client-protocol": {
-    "stars": 4752,
-    "pushed": "2026-11-26T14:02:26Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 865,
+    "stars": 4784,
+    "pushed": "2026-11-30T14:06:27Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 850,
     "archived": false
   },
   "ag-ui-protocol/ag-ui": {
-    "stars": 21852,
-    "pushed": "2026-11-26T01:43:15Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 1730,
+    "stars": 22247,
+    "pushed": "2026-11-30T14:42:47Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 1720,
     "archived": false
   },
   "zed-industries/lsap": {
     "error": "Not Found"
   },
   "botiverse/oar": {
-    "stars": 782,
-    "pushed": "2026-11-26T21:49:36Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 1139,
+    "stars": 818,
+    "pushed": "2026-11-30T11:03:57Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 1168,
     "archived": false
   },
   "HarnessRouter/harnessrouter": {
-    "stars": 4570,
-    "pushed": "2026-11-26T23:26:47Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 637,
+    "stars": 4610,
+    "pushed": "2026-11-30T18:42:34Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 629,
     "archived": false
   },
   "langchain-ai/agent-protocol": {
-    "stars": 700,
+    "stars": 701,
     "pushed": "2026-11-19T15:48:06Z",
     "lastRelease": "2026-11-19",
     "commits90d": 24,
     "archived": false
   },
   "deepseek-ai/deepseek-harness": {
-    "stars": 287671,
-    "pushed": "2026-11-22T11:00:05Z",
-    "lastRelease": "2026-11-22",
-    "commits90d": 14379,
+    "stars": 289198,
+    "pushed": "2026-11-28T12:36:09Z",
+    "lastRelease": "2026-11-28",
+    "commits90d": 14915,
     "archived": false
   },
   "anthropics/claude-code": {
-    "stars": 157230,
-    "pushed": "2026-11-26T22:31:56Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 435,
+    "stars": 157621,
+    "pushed": "2026-11-30T15:02:35Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 444,
     "archived": false
   },
   "openai/codex": {
-    "stars": 136590,
-    "pushed": "2026-11-27T01:15:08Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 4325,
+    "stars": 136891,
+    "pushed": "2026-11-30T18:38:37Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 4282,
     "archived": false
   },
   "sst/opencode": {
-    "stars": 229432,
-    "pushed": "2026-11-27T02:15:10Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 5245,
+    "stars": 230211,
+    "pushed": "2026-11-30T18:39:36Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 5289,
     "archived": false
   },
   "google-gemini/gemini-cli": {
-    "stars": 109199,
-    "pushed": "2026-11-27T01:14:43Z",
-    "lastRelease": "2026-11-27",
+    "stars": 109436,
+    "pushed": "2026-11-30T18:22:39Z",
+    "lastRelease": "2026-11-30",
     "commits90d": 257,
     "archived": false
   },
   "getcursor/cursor": {
-    "stars": 33361,
+    "stars": 33369,
     "pushed": "2026-05-12T15:25:06Z",
     "lastRelease": "2026-05-12",
     "commits90d": 0,
     "archived": false
   },
   "docker/docker-agent": {
-    "stars": 4720,
-    "pushed": "2026-11-26T22:06:52Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 2539,
+    "stars": 4729,
+    "pushed": "2026-11-30T18:10:31Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 2525,
     "archived": false
   },
   "HKUDS/AutoSwarm": {
-    "stars": 2701,
-    "pushed": "2026-11-26T09:13:44Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 117,
+    "stars": 2718,
+    "pushed": "2026-11-29T11:58:03Z",
+    "lastRelease": "2026-11-29",
+    "commits90d": 113,
     "archived": false
   },
   "google/ax": {
-    "stars": 14909,
-    "pushed": "2026-11-26T19:51:04Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 179,
+    "stars": 14975,
+    "pushed": "2026-11-30T18:29:11Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 184,
     "archived": false
   },
   "langchain-ai/langgraph": {
-    "stars": 45482,
-    "pushed": "2026-11-26T01:12:20Z",
-    "lastRelease": "2026-11-26",
+    "stars": 45623,
+    "pushed": "2026-11-30T17:25:38Z",
+    "lastRelease": "2026-11-30",
     "commits90d": 280,
     "archived": false
   },
   "awslabs/agentcore-samples": {
-    "stars": 3554,
-    "pushed": "2026-11-25T23:58:37Z",
-    "lastRelease": "2026-11-25",
-    "commits90d": 77,
+    "stars": 3563,
+    "pushed": "2026-11-30T18:08:06Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 73,
     "archived": false
   },
   "Tencent/LoopForge": {
-    "stars": 6011,
-    "pushed": "2026-11-27T01:17:18Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 456,
+    "stars": 6302,
+    "pushed": "2026-11-30T18:27:57Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 513,
     "archived": false
   },
   "pingdotgg/t3code": {
-    "stars": 81063,
-    "pushed": "2026-11-27T02:40:42Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 11357,
+    "stars": 84861,
+    "pushed": "2026-11-30T18:42:49Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 12424,
     "archived": false
   },
   "getpaseo/paseo": {
-    "stars": 25730,
-    "pushed": "2026-11-27T02:36:26Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 1667,
+    "stars": 26417,
+    "pushed": "2026-11-30T17:12:45Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 1817,
     "archived": false
   },
   "ccch1mneyyy/dsh-Go": {
-    "stars": 32760,
-    "pushed": "2026-11-26T18:56:46Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 4284,
+    "stars": 35158,
+    "pushed": "2026-11-30T16:43:35Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 4378,
     "archived": false
   },
   "herdrdev/herdr": {
-    "stars": 53078,
+    "stars": 53670,
     "pushed": "2026-11-19T22:15:19Z",
     "lastRelease": "2026-11-19",
-    "commits90d": 405,
+    "commits90d": 387,
     "archived": false
   },
   "temporalio/temporal": {
-    "stars": 24620,
-    "pushed": "2026-11-27T00:44:39Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 546,
+    "stars": 24788,
+    "pushed": "2026-11-30T18:44:38Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 543,
     "archived": false
   },
   "restatedev/restate": {
-    "stars": 4751,
-    "pushed": "2026-11-26T22:24:01Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 628,
+    "stars": 4758,
+    "pushed": "2026-11-30T18:34:52Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 673,
     "archived": false
   },
   "dapr/dapr-agents": {
-    "stars": 778,
-    "pushed": "2026-11-26T04:23:24Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 269,
+    "stars": 781,
+    "pushed": "2026-11-27T04:23:27Z",
+    "lastRelease": "2026-11-27",
+    "commits90d": 265,
     "archived": false
   },
   "agent-substrate/substrate": {
-    "stars": 8440,
-    "pushed": "2026-11-25T23:21:55Z",
-    "lastRelease": "2026-11-25",
-    "commits90d": 1099,
+    "stars": 8644,
+    "pushed": "2026-11-30T18:32:54Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 1072,
     "archived": false
   },
   "vicfei/dsh-super-agent": {
     "stars": 29,
-    "pushed": "2026-11-25T02:36:49Z",
-    "lastRelease": "2026-11-25",
-    "commits90d": 137,
+    "pushed": "2026-11-29T09:49:20Z",
+    "lastRelease": "2026-11-29",
+    "commits90d": 138,
     "archived": false
   },
   "ai-openshell/openshell": {
-    "stars": 21968,
-    "pushed": "2026-11-26T23:10:09Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 960,
+    "stars": 22068,
+    "pushed": "2026-11-30T18:36:53Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 952,
     "archived": false
   },
   "opensandbox-group/OpenSandbox": {
-    "stars": 17958,
-    "pushed": "2026-11-27T00:31:46Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 2994,
+    "stars": 18031,
+    "pushed": "2026-11-30T13:05:35Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 3124,
     "archived": false
   },
   "vicfei/agentdiary": {
@@ -289,31 +289,31 @@
     "archived": false
   },
   "Nasiko-Labs/nasiko": {
-    "stars": 11924,
-    "pushed": "2026-11-26T11:49:54Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 2871,
+    "stars": 11913,
+    "pushed": "2026-11-28T11:24:45Z",
+    "lastRelease": "2026-11-28",
+    "commits90d": 2941,
     "archived": false
   },
   "agentscope-ai/Piccolo": {
     "stars": 68,
-    "pushed": "2026-11-26T08:28:30Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 38,
+    "pushed": "2026-11-30T12:01:06Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 58,
     "archived": false
   },
   "agentscope-ai/AgentTeams": {
-    "stars": 6158,
-    "pushed": "2026-11-26T00:50:38Z",
-    "lastRelease": "2026-11-26",
-    "commits90d": 355,
+    "stars": 6193,
+    "pushed": "2026-11-30T14:13:33Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 374,
     "archived": false
   },
   "loopx-project/loopx": {
-    "stars": 6767,
-    "pushed": "2026-11-27T02:42:41Z",
-    "lastRelease": "2026-11-27",
-    "commits90d": 12631,
+    "stars": 6781,
+    "pushed": "2026-11-30T18:41:15Z",
+    "lastRelease": "2026-11-30",
+    "commits90d": 12722,
     "archived": false
   }
 }
