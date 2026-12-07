@@ -4,9 +4,9 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [nasiko](https://github.com/Nasiko-Labs/nasiko) | governance control plane | 🟡 beta | 11924 | 2871 | 2026-11-26 | ✓ |
-| [dsh-super-agent](https://github.com/vicfei/dsh-super-agent) | governance daemon | 🟡 beta | 29 | 137 | 2026-11-25 | ✓ |
-| [Piccolo](https://github.com/agentscope-ai/Piccolo) | decision models | 🟡 beta | 68 | 38 | 2026-11-26 | ✓ |
+| [nasiko](https://github.com/Nasiko-Labs/nasiko) | governance control plane | 🟡 beta | 11896 | 3202 | 2026-12-07 | ✓ |
+| [dsh-super-agent](https://github.com/vicfei/dsh-super-agent) | governance daemon | 🟡 beta | 32 | 138 | 2026-11-29 | ✓ |
+| [Piccolo](https://github.com/agentscope-ai/Piccolo) | decision models | 🟡 beta | 87 | 81 | 2026-12-07 | ✓ |
 
 ### notes
 - **nasiko** — The Open Runtime for AI agents — one control plane that discovers coding agents, attributes token spend per agent and model, routes models, and governs tools and flows. *(source-verified 2026-11-27)*
