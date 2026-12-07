@@ -4,12 +4,12 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [agent-team (DSH)](https://github.com/deepseek-ai/deepseek-harness) | experimental package | ⚪ experimental | 287671 | 14379 | 2026-11-22 | ✗ |
-| [AgentTeams](https://github.com/agentscope-ai/AgentTeams) | multi-agent OS | 🟡 beta | 6158 | 355 | 2026-11-26 | ✓ |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | framework | 🟢 production | 45482 | 280 | 2026-11-26 | ✗ |
-| [AX (Agent Executor)](https://github.com/google/ax) | cluster orchestrator | ⚪ experimental | 14909 | 179 | 2026-11-26 | ✓ |
-| [AutoSwarm](https://github.com/HKUDS/AutoSwarm) | orchestrator + desktop | 🟡 beta | 2701 | 117 | 2026-11-26 | ✓ |
-| [AgentCore](https://github.com/awslabs/agentcore-samples) | framework | 🟡 beta | 3554 | 77 | 2026-11-25 | ✗ |
+| [agent-team (DSH)](https://github.com/deepseek-ai/deepseek-harness) | experimental package | ⚪ experimental | 291906 | 14233 | 2026-12-05 | ✗ |
+| [AgentTeams](https://github.com/agentscope-ai/AgentTeams) | multi-agent OS | 🟡 beta | 6281 | 391 | 2026-12-07 | ✓ |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | framework | 🟢 production | 45956 | 303 | 2026-12-07 | ✗ |
+| [AX (Agent Executor)](https://github.com/google/ax) | cluster orchestrator | ⚪ experimental | 15113 | 209 | 2026-12-07 | ✓ |
+| [AgentCore](https://github.com/awslabs/agentcore-samples) | framework | 🟡 beta | 3583 | 123 | 2026-12-07 | ✗ |
+| [AutoSwarm](https://github.com/HKUDS/AutoSwarm) | orchestrator + desktop | 🟡 beta | 2742 | 106 | 2026-12-06 | ✓ |
 
 ### notes
 - **agent-team (DSH)** — DSH's native multi-agent roster/task-board (packages/experimental/agent-team). *(source-verified 2026-11-18)*
@@ -19,6 +19,6 @@
 - **LangGraph** — Graph-based agent workflow runtime; the orchestration incumbent. *(not yet source-verified)*
 - **AX (Agent Executor)** — Google's 'K8s for agents' — declarative Task/Workspace/Model, kubectl-shaped CLI, millions of tasks per cluster. *(source-verified 2026-11-18)*
   - ax.io/v1alpha1 manifests; Agent Substrate actors in gVisor WorkerPools; pluggable runner images (claude-code/custom); suspend/resume checkpointing; heavy-development warnings. Gateway manifests do ship a permission surface — egress allowlist (which hosts an agent may reach) plus credential injection without agent visibility — though no admission ladder or approval flow; kubectl remains the human surface.
+- **AgentCore** — AWS's managed agent runtime. *(not yet source-verified)*
 - **AutoSwarm** — Turn your installed agents into one team — selection, shared context/memory, parallel, approvals bridging. *(source-verified 2026-11-18)*
   - Host agent installs a Skill; delegates to 12 runtimes via their native CLIs; wait-any collection; in-flow approval handling; deliverable verification. Ships its own per-agent adapters where an interface layer (OAR) would serve.
-- **AgentCore** — AWS's managed agent runtime. *(not yet source-verified)*

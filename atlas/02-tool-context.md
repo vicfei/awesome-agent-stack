@@ -4,8 +4,8 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [MCP](https://github.com/modelcontextprotocol/modelcontextprotocol) | wire protocol | 🟢 production | 9775 | 277 | 2026-11-26 | ✗ |
-| [NLWeb](https://github.com/microsoft/nlweb) | protocol | ⚪ experimental | 6264 | 0 | 2026-08-11 | ✗ |
+| [MCP](https://github.com/modelcontextprotocol/modelcontextprotocol) | wire protocol | 🟢 production | 9863 | 273 | 2026-12-07 | ✗ |
+| [NLWeb](https://github.com/microsoft/nlweb) | protocol | ⚪ experimental | 6265 | 0 | 2026-08-11 | ✗ |
 | [agents.json](https://github.com/vercel/agents-json) | convention | ⚪ experimental | — | — | — | ✗ |
 
 ### notes
