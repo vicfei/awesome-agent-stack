@@ -4,10 +4,10 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | sandbox runtime | 🟡 beta | 17958 | 2994 | 2026-11-27 | ✓ |
-| [Agent Substrate](https://github.com/agent-substrate/substrate) | substrate | 🟡 beta | 8440 | 1099 | 2026-11-25 | ✗ |
-| [OpenShell](https://github.com/ai-openshell/openshell) | sandbox runtime | 🟡 beta | 21968 | 960 | 2026-11-26 | ✓ |
-| [worktree + bwrap pattern](https://github.com/vicfei/dsh-super-agent) | pattern | 🟢 production | 29 | 137 | 2026-11-25 | ✗ |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | sandbox runtime | 🟡 beta | 18430 | 3457 | 2026-12-14 | ✓ |
+| [Agent Substrate](https://github.com/agent-substrate/substrate) | substrate | 🟡 beta | 9049 | 1053 | 2026-12-14 | ✗ |
+| [OpenShell](https://github.com/ai-openshell/openshell) | sandbox runtime | 🟡 beta | 22464 | 948 | 2026-12-15 | ✓ |
+| [worktree + bwrap pattern](https://github.com/vicfei/dsh-super-agent) | pattern | 🟢 production | 33 | 138 | 2026-12-09 | ✗ |
 
 ### notes
 - **OpenSandbox** — Sandbox runtime for AI agents on your own infrastructure — unified lifecycle/exec/file APIs plus browsers and desktops, local Docker to Kubernetes. AAIF project. *(source-verified 2026-11-27)*

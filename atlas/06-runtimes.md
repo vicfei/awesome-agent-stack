@@ -4,13 +4,13 @@
 
 | entry | form | status | ★ | 90d commits | last push | governance-adjacent |
 |---|---|---|---|---|---|---|
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | runtime | 🟢 production | 287671 | 14379 | 2026-11-22 | ✗ |
-| [OpenCode](https://github.com/sst/opencode) | runtime | 🟡 beta | 229432 | 5245 | 2026-11-27 | ✗ |
-| [Codex](https://github.com/openai/codex) | runtime | 🟢 production | 136590 | 4325 | 2026-11-27 | ✗ |
-| [docker-agent](https://github.com/docker/docker-agent) | runtime (CLI plugin) | 🟢 production | 4720 | 2539 | 2026-11-26 | ✗ |
-| [Claude Code](https://github.com/anthropics/claude-code) | runtime | 🟢 production | 157230 | 435 | 2026-11-26 | ✗ |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | runtime | 🟡 beta | 109199 | 257 | 2026-11-27 | ✗ |
-| [Cursor](https://github.com/getcursor/cursor) | runtime (IDE) | 🟢 production | 33361 | 0 | 2026-05-12 | ✗ |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | runtime | 🟢 production | 295075 | 13831 | 2026-12-14 | ✗ |
+| [OpenCode](https://github.com/sst/opencode) | runtime | 🟡 beta | 233100 | 10859 | 2026-12-15 | ✗ |
+| [Codex](https://github.com/openai/codex) | runtime | 🟢 production | 138498 | 4422 | 2026-12-15 | ✗ |
+| [docker-agent](https://github.com/docker/docker-agent) | runtime (CLI plugin) | 🟢 production | 4746 | 2334 | 2026-12-14 | ✗ |
+| [Claude Code](https://github.com/anthropics/claude-code) | runtime | 🟢 production | 159292 | 432 | 2026-12-15 | ✗ |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | runtime | 🟡 beta | 109974 | 254 | 2026-12-15 | ✗ |
+| [Cursor](https://github.com/getcursor/cursor) | runtime (IDE) | 🟢 production | 33412 | 0 | 2026-05-12 | ✗ |
 
 ### notes
 - **DeepSeek Harness** — The open agent runtime with a full plugin system (Cordis), profiles, skills, MCP. *(source-verified 2026-11-18)*
